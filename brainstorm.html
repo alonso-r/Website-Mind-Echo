@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Brainstorm | Mind Echo Podcast</title>
+  <meta name="description" content="Episode ideas, guest profiles, and interview question frameworks for Mind Echo Podcast." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --brand: #1260e6; }
+    .brand { color: var(--brand); }
+    .bg-brand { background-color: var(--brand); }
+    .ring-brand { --tw-ring-color: var(--brand); }
+    body { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; }
+    .tag { display: inline-flex; align-items: center; border-radius: 9999px; padding: 0.2rem 0.75rem; font-size: 0.75rem; font-weight: 500; cursor: pointer; border: 1.5px solid transparent; transition: background 0.15s, color 0.15s; }
+    .tag.active { background-color: var(--brand); color: white; border-color: var(--brand); }
+    .tag:not(.active) { background-color: #f3f4f6; color: #374151; border-color: #e5e7eb; }
+    .tag:not(.active):hover { background-color: #e5e7eb; }
+    .idea-card { transition: opacity 0.2s; }
+    .idea-card.hidden { display: none; }
+  </style>
+</head>
+<body class="bg-neutral-50 text-neutral-900">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-neutral-200">
+    <div class="max-w-6xl mx-auto px-4 flex items-center justify-between h-16">
+      <a href="/" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl overflow-hidden bg-white border border-neutral-200">
+          <img src="/logo.png" alt="Mind Echo logo" class="h-full w-full object-contain" />
+        </div>
+        <div class="leading-tight">
+          <div class="font-semibold">Mind Echo Podcast</div>
+          <div class="text-xs text-neutral-500">with Alonso Rondón Tello</div>
+        </div>
+      </a>
+      <nav class="hidden sm:flex items-center gap-6 text-sm">
+        <a href="/#episodes" class="hover:text-neutral-600">Episodes</a>
+        <a href="/#contact" class="hover:text-neutral-600">Contact</a>
+        <a href="/#subscribe" class="hover:text-neutral-600">Subscribe</a>
+        <a href="/brainstorm.html" class="brand font-medium">Brainstorm</a>
+      </nav>
+      <a href="/#subscribe" class="inline-flex items-center rounded-xl bg-brand text-white px-3 py-2 text-sm font-medium shadow-sm hover:opacity-90 focus:outline-none focus:ring-2 ring-brand">Subscribe</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-brand text-white">
+    <div class="max-w-6xl mx-auto px-4 py-10 md:py-14">
+      <h1 class="text-3xl md:text-4xl font-bold tracking-tight">Episode Brainstorm</h1>
+      <p class="mt-3 text-white/90 max-w-xl">Ideas, guest profiles, and question frameworks to spark your next Mind Echo conversation.</p>
+    </div>
+  </section>
+
+  <!-- Filter tags -->
+  <div class="bg-white border-b border-neutral-200 sticky top-16 z-30">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap gap-2" id="filter-bar">
+      <button class="tag active" data-filter="all">All</button>
+      <button class="tag" data-filter="topic">Topics</button>
+      <button class="tag" data-filter="guest">Guest Profiles</button>
+      <button class="tag" data-filter="format">Formats</button>
+      <button class="tag" data-filter="question">Question Frameworks</button>
+    </div>
+  </div>
+
+  <!-- Ideas grid -->
+  <main class="max-w-6xl mx-auto px-4 py-10 md:py-14">
+    <div id="ideas-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- TOPICS -->
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="topic">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Topic</div>
+        <h2 class="text-lg font-semibold">From Idea to Exit: The Founder Journey</h2>
+        <p class="mt-2 text-sm text-neutral-600">Follow a founder from the first spark of an idea through fundraising, scaling, and finally an acquisition or IPO. What would they do differently?</p>
+        <div class="mt-4 flex flex-wrap gap-1">
+          <span class="tag active text-xs">Entrepreneurship</span>
+          <span class="tag active text-xs">Startup</span>
+        </div>
+      </div>
+
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="topic">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Topic</div>
+        <h2 class="text-lg font-semibold">Building in Germany vs. the US</h2>
+        <p class="mt-2 text-sm text-neutral-600">Compare the startup ecosystems, regulatory environments, and cultural differences. What unique advantages does the German market offer?</p>
+        <div class="mt-4 flex flex-wrap gap-1">
+          <span class="tag active text-xs">Germany</span>
+          <span class="tag active text-xs">Ecosystem</span>
+        </div>
+      </div>
+
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="topic">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Topic</div>
+        <h2 class="text-lg font-semibold">Immigrant Founders: Building Across Cultures</h2>
+        <p class="mt-2 text-sm text-neutral-600">How do founders who relocated to Germany leverage their multicultural background as a competitive edge?</p>
+        <div class="mt-4 flex flex-wrap gap-1">
+          <span class="tag active text-xs">Diversity</span>
+          <span class="tag active text-xs">Immigration</span>
+        </div>
+      </div>
+
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="topic">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Topic</div>
+        <h2 class="text-lg font-semibold">The Future of Work: Remote, Hybrid, or Back to Office?</h2>
+        <p class="mt-2 text-sm text-neutral-600">Leaders and founders share how their companies evolved their workplace strategy post-pandemic and what's working now.</p>
+        <div class="mt-4 flex flex-wrap gap-1">
+          <span class="tag active text-xs">Future of Work</span>
+          <span class="tag active text-xs">Culture</span>
+        </div>
+      </div>
+
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="topic">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Topic</div>
+        <h2 class="text-lg font-semibold">Bootstrapped vs. VC-Backed: Two Paths to Scale</h2>
+        <p class="mt-2 text-sm text-neutral-600">Contrast the mindsets, trade-offs, and outcomes of building a company without external funding versus raising venture capital.</p>
+        <div class="mt-4 flex flex-wrap gap-1">
+          <span class="tag active text-xs">Funding</span>
+          <span class="tag active text-xs">Strategy</span>
+        </div>
+      </div>
+
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="topic">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Topic</div>
+        <h2 class="text-lg font-semibold">AI Tools Transforming Small Businesses</h2>
+        <p class="mt-2 text-sm text-neutral-600">Practical stories from SMEs and startups using AI to cut costs, automate workflows, and find new revenue streams.</p>
+        <div class="mt-4 flex flex-wrap gap-1">
+          <span class="tag active text-xs">AI</span>
+          <span class="tag active text-xs">Innovation</span>
+        </div>
+      </div>
+
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="topic">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Topic</div>
+        <h2 class="text-lg font-semibold">Sustainable Business: Profit and Planet</h2>
+        <p class="mt-2 text-sm text-neutral-600">Founders making sustainability core to their business model — not just a marketing badge. What's the real ROI of going green?</p>
+        <div class="mt-4 flex flex-wrap gap-1">
+          <span class="tag active text-xs">Sustainability</span>
+          <span class="tag active text-xs">Impact</span>
+        </div>
+      </div>
+
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="topic">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Topic</div>
+        <h2 class="text-lg font-semibold">Failing Forward: Lessons from a Startup Failure</h2>
+        <p class="mt-2 text-sm text-neutral-600">An honest post-mortem on a company that didn't make it. What went wrong, what was learned, and how did it shape what came next?</p>
+        <div class="mt-4 flex flex-wrap gap-1">
+          <span class="tag active text-xs">Failure</span>
+          <span class="tag active text-xs">Resilience</span>
+        </div>
+      </div>
+
+      <!-- GUEST PROFILES -->
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="guest">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Guest Profile</div>
+        <h2 class="text-lg font-semibold">Series A Founder, 12–36 Months In</h2>
+        <p class="mt-2 text-sm text-neutral-600">Past the chaos of early traction, now scaling a team and finding product-market fit. Fresh perspective with real stakes — highly relatable to listeners building their own ventures.</p>
+        <div class="mt-4 flex flex-wrap gap-1">
+          <span class="tag active text-xs">Startup</span>
+          <span class="tag active text-xs">Founder</span>
+        </div>
+      </div>
+
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="guest">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Guest Profile</div>
+        <h2 class="text-lg font-semibold">Corporate Innovation Leader</h2>
+        <p class="mt-2 text-sm text-neutral-600">The head of innovation or an internal venture unit at a large German company (e.g. automotive, logistics, manufacturing). What does entrepreneurship look like from inside a corporation?</p>
+        <div class="mt-4 flex flex-wrap gap-1">
+          <span class="tag active text-xs">Corporate</span>
+          <span class="tag active text-xs">Innovation</span>
+        </div>
+      </div>
+
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="guest">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Guest Profile</div>
+        <h2 class="text-lg font-semibold">Angel Investor / Venture Partner</h2>
+        <p class="mt-2 text-sm text-neutral-600">Someone deploying capital in the DACH region. They see hundreds of pitches — what separates the funded from the forgotten?</p>
+        <div class="mt-4 flex flex-wrap gap-1">
+          <span class="tag active text-xs">Investing</span>
+          <span class="tag active text-xs">VC</span>
+        </div>
+      </div>
+
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="guest">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Guest Profile</div>
+        <h2 class="text-lg font-semibold">First-Generation Entrepreneur</h2>
+        <p class="mt-2 text-sm text-neutral-600">No family playbook, no safety net. Someone who built a business from scratch without the advantage of an entrepreneurial background — raw, inspiring, and instructive.</p>
+        <div class="mt-4 flex flex-wrap gap-1">
+          <span class="tag active text-xs">Founder</span>
+          <span class="tag active text-xs">Diversity</span>
+        </div>
+      </div>
+
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="guest">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Guest Profile</div>
+        <h2 class="text-lg font-semibold">CEO Who Returned After a Failed Exit</h2>
+        <p class="mt-2 text-sm text-neutral-600">They sold, stepped back, and then returned to build again. What does entrepreneurship look like the second (or third) time around?</p>
+        <div class="mt-4 flex flex-wrap gap-1">
+          <span class="tag active text-xs">Serial Founder</span>
+          <span class="tag active text-xs">Resilience</span>
+        </div>
+      </div>
+
+      <!-- FORMATS -->
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="format">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Format</div>
+        <h2 class="text-lg font-semibold">The Rapid-Fire Round</h2>
+        <p class="mt-2 text-sm text-neutral-600">Close every episode with 5–8 quick-fire questions (best business book, worst advice ever received, morning routine). Creates memorable, shareable moments.</p>
+        <div class="mt-4 flex flex-wrap gap-1">
+          <span class="tag active text-xs">Segment</span>
+          <span class="tag active text-xs">Engagement</span>
+        </div>
+      </div>
+
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="format">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Format</div>
+        <h2 class="text-lg font-semibold">Solo Deep-Dive Episode</h2>
+        <p class="mt-2 text-sm text-neutral-600">Alonso shares his own perspective on a topic — trends in the German startup scene, lessons from past guests, or frameworks he finds useful. Builds the host brand.</p>
+        <div class="mt-4 flex flex-wrap gap-1">
+          <span class="tag active text-xs">Solo</span>
+          <span class="tag active text-xs">Host Brand</span>
+        </div>
+      </div>
+
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="format">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Format</div>
+        <h2 class="text-lg font-semibold">Two Founders, One Topic</h2>
+        <p class="mt-2 text-sm text-neutral-600">Invite two guests with contrasting views — e.g., a bootstrapper and a VC-backed founder — for a structured debate. Dynamic and engaging for listeners.</p>
+        <div class="mt-4 flex flex-wrap gap-1">
+          <span class="tag active text-xs">Panel</span>
+          <span class="tag active text-xs">Debate</span>
+        </div>
+      </div>
+
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="format">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Format</div>
+        <h2 class="text-lg font-semibold">Live Pitch Review</h2>
+        <p class="mt-2 text-sm text-neutral-600">A founder pitches their startup live on air and receives candid feedback from an investor or experienced operator. High drama, high value.</p>
+        <div class="mt-4 flex flex-wrap gap-1">
+          <span class="tag active text-xs">Interactive</span>
+          <span class="tag active text-xs">Pitch</span>
+        </div>
+      </div>
+
+      <!-- QUESTION FRAMEWORKS -->
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="question">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Question Framework</div>
+        <h2 class="text-lg font-semibold">The Origin Story Arc</h2>
+        <ul class="mt-2 text-sm text-neutral-600 space-y-1 list-disc list-inside">
+          <li>What problem were you trying to solve before the company existed?</li>
+          <li>What was the exact moment you decided to start?</li>
+          <li>Who was the first person who believed in you — and why?</li>
+          <li>What would the 20-year-old version of you think of what you've built?</li>
+        </ul>
+      </div>
+
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="question">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Question Framework</div>
+        <h2 class="text-lg font-semibold">The Hard Moment Arc</h2>
+        <ul class="mt-2 text-sm text-neutral-600 space-y-1 list-disc list-inside">
+          <li>What's the decision you almost didn't make — and are most glad you did?</li>
+          <li>Describe the lowest point in building this company.</li>
+          <li>Have you ever thought seriously about quitting? What stopped you?</li>
+          <li>What's something you were deeply wrong about for too long?</li>
+        </ul>
+      </div>
+
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="question">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Question Framework</div>
+        <h2 class="text-lg font-semibold">The Strategy Arc</h2>
+        <ul class="mt-2 text-sm text-neutral-600 space-y-1 list-disc list-inside">
+          <li>What's a widely-held belief in your industry that you think is wrong?</li>
+          <li>How do you decide what NOT to do?</li>
+          <li>Who are you building for in 10 years — the same customer?</li>
+          <li>What's the one unfair advantage that truly differentiates you?</li>
+        </ul>
+      </div>
+
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="question">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Question Framework</div>
+        <h2 class="text-lg font-semibold">The People & Culture Arc</h2>
+        <ul class="mt-2 text-sm text-neutral-600 space-y-1 list-disc list-inside">
+          <li>How do you hire for values, not just skills?</li>
+          <li>Tell me about someone you let go too late — and what you learned.</li>
+          <li>What's the culture behavior you're most proud of nurturing?</li>
+          <li>How do you keep yourself from becoming the bottleneck?</li>
+        </ul>
+      </div>
+
+      <div class="idea-card rounded-2xl border border-neutral-200 bg-white shadow-sm p-6" data-category="question">
+        <div class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-3">Question Framework</div>
+        <h2 class="text-lg font-semibold">The Forward-Look Arc</h2>
+        <ul class="mt-2 text-sm text-neutral-600 space-y-1 list-disc list-inside">
+          <li>What will the world need to believe for your company to be huge?</li>
+          <li>If a well-funded competitor copied you today, what would they miss?</li>
+          <li>What's the next 90-day bet you're most excited about?</li>
+          <li>What advice would you give a founder starting today in your space?</li>
+        </ul>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-neutral-200 bg-white">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-neutral-600">
+      <div>© <span id="year"></span> Mind Echo Podcast</div>
+      <div class="flex items-center gap-4">
+        <a href="/" class="underline decoration-neutral-300 hover:decoration-transparent">← Back to site</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Filter logic
+    const filterBar = document.getElementById('filter-bar');
+    const cards = document.querySelectorAll('.idea-card');
+
+    filterBar.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-filter]');
+      if (!btn) return;
+      const filter = btn.dataset.filter;
+
+      filterBar.querySelectorAll('button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      cards.forEach(card => {
+        if (filter === 'all' || card.dataset.category === filter) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
